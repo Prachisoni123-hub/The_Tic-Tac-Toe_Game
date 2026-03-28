@@ -1,0 +1,81 @@
+/* full document styling */
+*{
+    margin: 0;
+    padding: 0;
+}
+html, body {
+    height: 100%;
+}
+/*  body */
+
+body{
+    background-color: #b976a4;
+    text-align: center;
+    
+}
+.container{
+    /* 70% of view port height */
+     height: 100vh; 
+       display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.game{
+    /* vmin is the one % smaller dimesnsion than viewport */
+    height: 60vmin;
+    width: 60vmin;
+    /* all comes under same line */
+    display: flex;
+    /* jagah nhi h to nextline me ajao */
+    flex-wrap: wrap;
+    /* push them into center we have to justify the content*/
+    justify-content: center;
+    align-items: center;
+    /* gap between them */
+    gap: 1.5vmin;
+}
+.box{
+    height: 18vmin;
+    width: 18vmin;
+    /*  curved border */
+    border-radius: 1rem;
+    border: none;
+    box-shadow: 0 0 1rem rgba(0,0,0,0.5) ;
+    font-size: 8vmin;
+    color: #280784;
+    background-color: khaki;
+}
+
+#reset-btn{
+
+    padding:1rem;
+font-size: 1.25rem;
+background-color: rgb(99, 194, 238);
+color: black ;
+border-radius: 0.5rem;
+ margin-top: 2rem; 
+ border: none;
+
+}
+#newgame-btn{
+     padding:1rem;
+font-size: 1.25rem;
+background-color: rgb(99, 194, 238);
+color: black ;
+border-radius: 0.5rem;
+ margin-top: 2rem; 
+  border: none;
+
+}
+#msg{
+    color:khaki;
+    font-size: 5vmin;
+    
+}
+.msgcontainer{
+     height: 80vmin;
+     display: flex;
+}
+.hide{
+    display: none;
+}
